@@ -16,8 +16,8 @@ Most people who understand AI don't understand harm. Most people who understand 
 
 | Product | What it is | Where |
 | :---- | :---- | :---- |
-| **Iris** | A flight simulator for the coffee chat. Voice-first conversation coach, **with paying subscribers** | [meet-iris.app](https://meet-iris.app) |
-| **GAWK** | A peep show in reverse. Attention training for real connection (sensitive-domain AI) | [gawk.pics](https://gawk.pics) |
+| **Iris** | Practice the hard conversations out loud, before you have them. A voice-first conversation coach, **with paying subscribers** | [meet-iris.app](https://meet-iris.app) |
+| **GAWK** | Attention training for real connection (sensitive-domain AI) | [gawk.pics](https://gawk.pics) |
 | **SidekickGPT** | A custom GPT for adults with questions about sex, intimacy, or relationships. It gives brief educational guidance and points to practical next steps, grounded in Communication, Consent, and Respect. | [lanaestjohn.com/sidekick](https://lanaestjohn.com/sidekick) |
 | **Dirty Talk Generator** | Sensitive-domain AI: an interactive practice tool | [lanaestjohn.com](https://lanaestjohn.com/dirty-talk-generator/) |
 | **Unflustered** | A conversation-confidence product grounded in my own framework | *in progress* |
