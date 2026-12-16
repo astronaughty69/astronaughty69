@@ -59,6 +59,14 @@ Bespoke tools I build for a real person or a real need, then sometimes generaliz
 
 - **As If! Wardrobe** — a private digital closet with a photo fitting room and saved looks. Its Suitcase page lets you build and edit outfits for each day or occasion, then check off or export a packing list that counts reused pieces once.
 
+### Private builds gallery
+
+Screenshots of custom-built tools, using generic examples only. Private source code, personal information, and original client or family data are not shared.
+
+**Holiday Question Coach** — a generic rehearsal scenario demonstrating response options, boundary-setting, delivery cues, and my Five Building Blocks framework.
+
+<img src="screenshots/private-holiday-question-coach.jpg" alt="Holiday Question Coach showing a generic practice question and response options" width="540" />
+
 ### In progress
 
 - **Unflustered** — the general, commercial version of the holiday tool: more conversation topics, confidence tracking, and privacy-first data controls (explicit consent, data export and deletion). Grounded in my Five Building Blocks to a Healthy Sexuality (2010).  
