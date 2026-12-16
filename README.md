@@ -4,11 +4,11 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lanaestjohn) [![The Love Lab](https://img.shields.io/badge/The_Love_Lab-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://sub.themamasutra.com) [![Website](https://img.shields.io/badge/lanaestjohn.com-1a1a1a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lanaestjohn.com) [![Live](https://img.shields.io/badge/Live-meet--iris.app-16a34a?style=for-the-badge)](https://meet-iris.app)
 
-**Sexologist and educator who builds and ships AI products, with a focus on sensitive, human domains and the safety they deserve.**
+**Sexologist, educator, and AI product builder working at the intersection of human behavior, trust & safety, and responsible AI deployment.**
 
-Most people who understand AI don't understand harm. Most people who understand harm can't read the code. I work in the overlap. I direct coding agents, ship real products, and test whether they actually behave the way they claim.
+I bring two decades of expertise in human sexuality, consent, and interpersonal dynamics to the development of AI products in sensitive human domains. I direct coding agents, ship real products, and test whether they actually behave the way they claim.
 
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=anthropic&logoColor=white) ![Lovable](https://img.shields.io/badge/Lovable-FF4785?logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?logo=stripe&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=anthropic&logoColor=white) ![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-10A37F?logo=openai&logoColor=white) ![Lovable](https://img.shields.io/badge/Lovable-FF4785?logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?logo=stripe&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
 
 ---
 
@@ -60,7 +60,7 @@ Bespoke tools I build for a real person or a real need, then sometimes generaliz
 
 ### How I work
 
-Agent-first. I use **Claude Code, Lovable, GitHub, Vercel, Supabase, Stripe, and OAuth** to design, ship, and secure live products. I don't hand-code line by line, and I say so plainly. What I bring is the instinct to catch when a system falsely claims to work: a security sweep on one product surfaced a token leak and an unauthenticated cost-exhaustion vector; I was told a sign-in was "locked down," viewed the source, and found the data was publicly readable. **Verify, don't trust the claim.** That's the way i work.
+Agent-first. I use **Claude Code, OpenAI Codex, Lovable, GitHub, Vercel, Supabase, Stripe, and OAuth** to design, ship, and secure live products. I lead agent-assisted development from concept through deployment, testing, and security review. What I bring is the instinct to catch when a system falsely claims to work: a security sweep on one product surfaced a token leak and an unauthenticated cost-exhaustion vector; I was told a sign-in was "locked down," viewed the source, and found the data was publicly readable. **Verify, don't trust the claim.** That's the way I work.
 
 ### Connect
 
