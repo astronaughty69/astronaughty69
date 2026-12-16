@@ -21,7 +21,7 @@ Most people who understand AI don't understand harm. Most people who understand 
 | **SidekickGPT** | A custom GPT for adults with questions about sex, intimacy, or relationships. It gives brief educational guidance and points to practical next steps, grounded in Communication, Consent, and Respect. | [lanaestjohn.com/sidekick](https://lanaestjohn.com/sidekick) |
 | **Dirty Talk Generator** | Sensitive-domain AI: an interactive practice tool | [lanaestjohn.com](https://lanaestjohn.com/dirty-talk-generator/) |
 | **Unflustered** | A conversation-confidence product grounded in my own framework | *in progress* |
-| **AI Services One-Pager** | A site for coaches, therapists, wellness practitioners, course creators, and solo professionals to see what I can build and how I approach safety when their work is sensitive. | *Private source, not linked* |
+| **AI Services Studio** | A site for coaches, therapists, wellness practitioners, course creators, and solo professionals to see what I can build and how I approach safety when their work is sensitive. | [studio.lanaestjohn.com](https://studio.lanaestjohn.com) |
 
 ---
 
