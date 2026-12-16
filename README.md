@@ -1,6 +1,6 @@
 # Hi, I'm Dr. Lanae St.John 
 
-> 🔥 *"astronaughty" is my Burning Man playa name.*
+> *"astronaughty" is my Burning Man playa name.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lanaestjohn) [![The Love Lab](https://img.shields.io/badge/The_Love_Lab-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://sub.themamasutra.com) [![Website](https://img.shields.io/badge/lanaestjohn.com-1a1a1a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lanaestjohn.com) [![Live](https://img.shields.io/badge/Live-meet--iris.app-16a34a?style=for-the-badge)](https://meet-iris.app)
 
