@@ -4,7 +4,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lanaestjohn) [![The Love Lab](https://img.shields.io/badge/The_Love_Lab-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://sub.themamasutra.com) [![Website](https://img.shields.io/badge/lanaestjohn.com-1a1a1a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lanaestjohn.com) [![Live](https://img.shields.io/badge/Live-meet--iris.app-16a34a?style=for-the-badge)](https://meet-iris.app)
 
-**Sexologist, educator, and AI product builder working at the intersection of human behavior, trust & safety, and responsible AI deployment.**
+**Sexologist, educator, and AI product builder focused on human behavior, trust & safety, and responsible AI deployment.**
 
 I bring two decades of expertise in human sexuality, consent, and interpersonal dynamics to the development of AI products in sensitive human domains. I direct coding agents, ship real products, and test whether they actually behave the way they claim.
 
@@ -27,11 +27,19 @@ I bring two decades of expertise in human sexuality, consent, and interpersonal 
 
 ### Featured
 
-<!-- Add one clean screenshot per app. Replace each placeholder line below with: ![Name](image-url-or-repo-path) -->
+| [Iris](https://meet-iris.app) | [GAWK](https://gawk.pics) |
+| :--- | :--- |
+| [![Iris free conversation practice demo](screenshots/iris.jpg)](https://meet-iris.app/demo) | [![GAWK free attention training demo](screenshots/gawk.jpg)](https://gawk.pics/demo) |
+| Free conversation-practice demo | Free attention-training demo |
 
-&nbsp;
+| [SidekickGPT](https://lanaestjohn.com/sidekick) | [Dirty Talk Generator](https://lanaestjohn.com/dirty-talk-generator/) |
+| :--- | :--- |
+| [![Sidekick public signup page](screenshots/sidekick.jpg)](https://lanaestjohn.com/sidekick) | [![Dirty Talk Generator public access page](screenshots/dirty-talk-generator.jpg)](https://lanaestjohn.com/dirty-talk-generator/) |
+| Public signup page (18+) | Public purchase page (18+) |
 
-*Screenshots coming — one per live app.*
+**[AI Services Studio](https://studio.lanaestjohn.com)** — custom AI tools for sensitive human domains
+
+[![AI Services Studio website](screenshots/ai-services-studio.jpg)](https://studio.lanaestjohn.com)
 
 ---
 
